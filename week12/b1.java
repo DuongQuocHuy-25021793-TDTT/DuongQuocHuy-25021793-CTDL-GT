@@ -2,7 +2,7 @@ package week12;
 
 import java.util.Arrays;
 
-class advancedfloyd {
+class advancedfloyd1 {
     static int INF = (int)1e8;
     static int[][] floyd(int[][] dist) {
         int n = dist.length;
